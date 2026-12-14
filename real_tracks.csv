@@ -1,0 +1,6 @@
+segment_id,segment_name,line_name,max_speed_kmh,status
+SEG_TVC_QLN,Trivandrum to Kollam Sector,Southern Trunk Line,130,Operational
+SEG_QLN_ERS,Kollam to Ernakulam Sector,Southern Trunk Line,110,Operational
+SEG_ERS_PGT,Ernakulam to Palakkad Sector,Southern Trunk Line,110,Operational
+SEG_PGT_MAS,Palakkad to MGR Chennai Central Sector,Southern Trunk Line,130,Operational
+SEG_ALT_DVL,Dynamic Diversion Loop B,Southern Trunk Line,90,Operational
